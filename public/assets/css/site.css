@@ -71,7 +71,7 @@ h4,.h4{font-size:14px;color:var(--brass);margin-bottom:16px;font-weight:600}
 footer{background:#161e2a;color:#8d929a;font-size:13px;padding:24px 0;text-align:center}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
 @media(max-width:760px){body{font-size:16px}.hero-grid,.about,.two,.proj,.show{grid-template-columns:minmax(0,1fr);gap:32px}
-.photo{max-width:240px;order:-1}.art{max-width:200px}.side{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}
+.photo{max-width:240px;order:-1;margin:10px}.art{max-width:200px}.side{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}
 section{padding:60px 0}.head h2,.head .h2{font-size:32px}.hero{padding:64px 0 56px}.nav ul a{padding:10px 8px}
 .ep{grid-template-columns:48px minmax(0,1fr)}.ep .len{grid-column:2}}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:20;background:var(--paper);padding:8px 12px}
