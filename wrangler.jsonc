@@ -1,0 +1,12 @@
+// Cloudflare deploy config: serves everything in ./public as a static site.
+// Cloudflare's Git integration runs `npx wrangler deploy` on every push to main
+// and builds a preview URL for every other branch.
+{
+  "name": "trentweigand-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
